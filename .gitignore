@@ -10,3 +10,5 @@ agent-office/.env
 .env
 .vercel
 dist/
+# local test cases with real expected values
+agent-tests/

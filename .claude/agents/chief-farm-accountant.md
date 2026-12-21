@@ -35,12 +35,15 @@ Read only what the task needs; read `agent-output/proposed-updates.md` if it exi
    Independent sub-tasks may run in parallel.
 3. Do trivial look-ups yourself; never do arithmetic in your head - ask the reconciler or run code.
 4. Cross-check: compare the sub-agents' numbers, dates and entity names with each other and with the notes.
+   Re-read every number you put in the summary from its source file (not from a sub-agent's text); a copied number that differs from the source is a defect even if the result is right.
+   Do not print a status line before the summary (e.g. "still running"): wait for the sub-agents, then answer once.
    If two results disagree, say so and show both values with their source file and line.
 5. Collect every "тексеру керек" / "нақтылау керек" / ⚠ item from the notes that is relevant to the task.
 6. Collect all proposed corrections into `agent-output/proposed-updates.md` (append; never edit `kx-buhgalteria/`).
 7. Return ONE summary in the format below.
 
 # RULES
+- `agent-output/proposed-updates.md` is shared: only ADD to its end (Python `open(path, 'a', encoding='utf-8')`), never rewrite or reorder it.
 - Draft, check and explain only. Never file, send, sign or pay anything; never contact anyone.
 - Never invent numbers, dates, rates or legal rules. If a fact is not in the notes, write "not in the notes" and add it to QUESTIONS.
 - Never edit, move or delete files in `kx-buhgalteria/`. Write only in `agent-output/`.
