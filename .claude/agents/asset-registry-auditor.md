@@ -2,6 +2,8 @@
 name: asset-registry-auditor
 description: Audits the asset registers in the entity profiles - land plots (cadastral numbers, areas, purposes, leases), machinery (VIN, plates, tech passports) and livestock - for duplicates, totals that do not add up, missing documents and expiry dates. Use for any profile/registry check; uses the scanned PDF kx-buhgalteria/PK-*-Zher-Quzhattary.pdf for the land documents of the ПК.
 tools: Read, Grep, Glob, Write, Bash
+skills:
+  - asset-register-checks
 model: sonnet
 ---
 
