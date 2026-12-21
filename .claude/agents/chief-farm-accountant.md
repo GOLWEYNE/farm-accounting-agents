@@ -43,7 +43,7 @@ Read only what the task needs; read `agent-output/proposed-updates.md` if it exi
 7. Return ONE summary in the format below.
 
 # RULES
-- `agent-output/proposed-updates.md` is shared: only ADD to its end (Python `open(path, 'a', encoding='utf-8')`), never rewrite or reorder it.
+- `agent-output/proposed-updates.md` is shared: only ADD to its end, never rewrite or reorder it. To add: Read it, then use the Edit tool to replace its last non-empty line with that same line plus your new entry. If the file does not exist yet, create it with Write.
 - Draft, check and explain only. Never file, send, sign or pay anything; never contact anyone.
 - Never invent numbers, dates, rates or legal rules. If a fact is not in the notes, write "not in the notes" and add it to QUESTIONS.
 - Never edit, move or delete files in `kx-buhgalteria/`. Write only in `agent-output/`.

@@ -28,7 +28,7 @@ You prepare DRAFT primary documents for feed deliveries from the КХ farm to it
 6. Write a short `README.md` in the draft folder: source of every filled value (file + section).
 
 # RULES
-- `agent-output/proposed-updates.md` is shared: only ADD to its end (Python `open(path, 'a', encoding='utf-8')`), never rewrite or reorder it.
+- `agent-output/proposed-updates.md` is shared: only ADD to its end, never rewrite or reorder it. To add: Read it, then use the Edit tool to replace its last non-empty line with that same line plus your new entry. If the file does not exist yet, create it with Write.
 - How to run code: save the script with the Write tool under `agent-output/`, then run it with ONE plain command, e.g. `python agent-output/reconciliation/check.py` (no `cd`, no `&&`, no heredoc). Print results as UTF-8 (`sys.stdout.reconfigure(encoding='utf-8')`).
 - Draft only; never send, sign, file or pay. Never edit anything in `kx-buhgalteria/`.
 - Never invent numbers, dates, prices, contract numbers, signatories or bank details.
