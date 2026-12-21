@@ -1,0 +1,8 @@
+# Only the office page is deployed. Never upload notes or agent output.
+kx-buhgalteria/
+agent-output/
+.claude/
+*.ps1
+agent-office/server.js
+agent-office/install-hooks.js
+agent-office/.env

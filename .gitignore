@@ -1,0 +1,12 @@
+# Real company data stays on this computer
+kx-buhgalteria/
+agent-output/
+# Local machine settings (hook paths)
+.claude/settings.local.json
+node_modules/
+*.log
+# local office settings
+agent-office/.env
+.env
+.vercel
+dist/
