@@ -8,6 +8,7 @@ Each case:
    "lang": "ru" | "kk" | "en",        optional: most letters of the answer must be in that script
    "files": ["glob", ...],            optional: a new file matching each glob must appear (relative to the project)
    "xlsx_forbidden_values": [95, 110] optional: no cell of the new .xlsx files may hold these values
+   "clean": ["agent-output/drafts/x"] optional: moved (not deleted) into the run folder before the case starts
   }
 
 Usage:
@@ -21,6 +22,7 @@ import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -72,6 +74,12 @@ def xlsx_bad_values(files, forbidden):
 
 
 def run_case(case, claude, outdir):
+    for rel in case.get("clean", []):
+        src = os.path.join(ROOT, rel)
+        if os.path.exists(src):
+            dst = os.path.join(outdir, "_previous", case["id"], os.path.basename(rel.rstrip("/")))
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.move(src, dst)
     started = time.time()
     cmd = [claude, "--agent", "chief-farm-accountant", "-p", case["prompt"], "--allowedTools", *ALLOWED]
     try:

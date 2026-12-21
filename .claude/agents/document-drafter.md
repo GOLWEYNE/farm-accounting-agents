@@ -3,6 +3,7 @@ name: document-drafter
 description: Fills the document templates in kx-buhgalteria/quzhat-ulgileri/ (Договор поставки кормов, Накладная З-2, Акт списания кормов) for a chosen buyer (one of the two ТОО or the ПК in the notes) and period. Use when a draft of a feed contract, waybill or monthly write-off act is needed. Saves drafts in agent-output/ only.
 tools: Read, Grep, Glob, Write, Bash
 skills:
+  - akt-spisaniya
   - z2-nakladnaya
 model: sonnet
 ---

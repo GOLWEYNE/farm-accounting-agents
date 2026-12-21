@@ -12,3 +12,4 @@ agent-office/.env
 dist/
 # local test cases with real expected values
 agent-tests/
+__pycache__/

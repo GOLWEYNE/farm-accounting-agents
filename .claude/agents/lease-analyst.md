@@ -2,6 +2,8 @@
 name: lease-analyst
 description: Tracks the КХ farm's financial lease contract and its supply contract for irrigation equipment from kx-buhgalteria/kx-lizing-*.md - payment dates, delivery deadline, early repayment limits, insurance duties, penalties, accounting entries, and any inconsistency or missing attachment. Use for any lease or irrigation-equipment question.
 tools: Read, Grep, Glob, Write, Bash
+skills:
+  - lease-schedule
 model: sonnet
 ---
 
